@@ -1,0 +1,90 @@
+{
+  "stage": "stage3_closure",
+  "benchmark": "b_calib (N=400, seed=101, dict=TW)",
+  "controls": {
+    "ctrl_pos_empirical": {
+      "coverage": 1.0,
+      "S_sys_cond": 0.9675,
+      "bottleneck": "f_grp_lev",
+      "typo_ed1_cand_rate": 0.000132,
+      "typo_ed1_acct_rate": 0.0025,
+      "rt_ltr_full": {
+        "Top1": 0.0575,
+        "Top3_secondary": 0.175,
+        "MRR": 0.189138,
+        "MeanRank": 10.4675,
+        "AbsRankShift": 0.0325
+      },
+      "rt_ltr_nodict": {
+        "Top1": 0.05,
+        "Top3_secondary": 0.1675,
+        "MRR": 0.185067,
+        "MeanRank": 10.375,
+        "AbsRankShift": 0.125
+      },
+      "rt_geom": {
+        "Top1": 0.06,
+        "Top3_secondary": 0.1525,
+        "MRR": 0.187627,
+        "MeanRank": 10.59,
+        "AbsRankShift": 0.09
+      }
+    },
+    "ctrl_neg_star1": {
+      "coverage": 1.0,
+      "S_sys_cond": 0.05,
+      "bottleneck": "f_grp_lev",
+      "typo_ed1_cand_rate": 1.0,
+      "typo_ed1_acct_rate": 1.0,
+      "rt_ltr_full": {
+        "Top1": 0.99,
+        "Top3_secondary": 1.0,
+        "MRR": 0.995,
+        "MeanRank": 1.01,
+        "AbsRankShift": 9.49
+      },
+      "rt_ltr_nodict": {
+        "Top1": 0.9975,
+        "Top3_secondary": 1.0,
+        "MRR": 0.99875,
+        "MeanRank": 1.0025,
+        "AbsRankShift": 9.4975
+      },
+      "rt_geom": {
+        "Top1": 1.0,
+        "Top3_secondary": 1.0,
+        "MRR": 1.0,
+        "MeanRank": 1.0,
+        "AbsRankShift": 9.5
+      }
+    },
+    "ctrl_neg_rand_ascii": {
+      "coverage": 1.0,
+      "S_sys_cond": 0.0525,
+      "bottleneck": "f_markov",
+      "typo_ed1_cand_rate": 0.0,
+      "typo_ed1_acct_rate": 0.0,
+      "rt_ltr_full": {
+        "Top1": 0.8475,
+        "Top3_secondary": 0.92,
+        "MRR": 0.891945,
+        "MeanRank": 1.7925,
+        "AbsRankShift": 8.7075
+      },
+      "rt_ltr_nodict": {
+        "Top1": 0.8575,
+        "Top3_secondary": 0.9325,
+        "MRR": 0.899228,
+        "MeanRank": 1.6375,
+        "AbsRankShift": 8.8625
+      },
+      "rt_geom": {
+        "Top1": 0.13,
+        "Top3_secondary": 0.37,
+        "MRR": 0.323151,
+        "MeanRank": 6.65,
+        "AbsRankShift": 3.85
+      }
+    }
+  }
+}

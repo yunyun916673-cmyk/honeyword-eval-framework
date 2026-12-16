@@ -1,0 +1,97 @@
+{
+  "seed": 202703,
+  "root_disjoint_split": {
+    "surnames": {
+      "total_unique": 60,
+      "synth_only_count": 31,
+      "attack_only_count": 29,
+      "overlap_count": 0,
+      "overlap_rate": 0.0
+    },
+    "places_pinyin": {
+      "total_unique": 16983,
+      "synth_only_count": 8513,
+      "attack_only_count": 8470,
+      "overlap_count": 0,
+      "overlap_rate": 0.0
+    },
+    "zhuyin_tokens": {
+      "total_unique": 14708,
+      "synth_only_count": 7349,
+      "attack_only_count": 7359,
+      "overlap_count": 0,
+      "overlap_rate": 0.0
+    },
+    "slang_trends": {
+      "total_unique": 2280,
+      "synth_only_count": 1135,
+      "attack_only_count": 1145,
+      "overlap_count": 0,
+      "overlap_rate": 0.0
+    }
+  },
+  "template_disjoint_split": {
+    "synth_templates": [
+      "S1_roc_yymmdd",
+      "S2_underscore_mmdd",
+      "S3_even_year",
+      "S4_bang_2d",
+      "S5_cap_3d",
+      "S6_zhuyin_mmdd",
+      "S7_mobile_even_op"
+    ],
+    "attack_templates": [
+      "A1_odd_year",
+      "A2_suffix_123_1234",
+      "A3_suffix_520_1314",
+      "A4_suffix_888_666",
+      "A5_at_2d",
+      "A6_zhuyin_odd_year",
+      "A7_mobile_odd_op"
+    ],
+    "overlap_count": 0,
+    "overlap_rate": 0.0
+  },
+  "b_calib_tw_composition": {
+    "natural_split_b_rule_covered": 35,
+    "natural_split_b_unseen_root": 15,
+    "synthetic_disjoint_unseen_root": 20,
+    "strong_natural_split_b": 70,
+    "strong_synthetic": 0
+  },
+  "b_test_unique_tw_composition": {
+    "natural_split_b_rule_covered": 175,
+    "natural_split_b_unseen_root": 75,
+    "synthetic_disjoint_unseen_root": 100,
+    "strong_natural_split_b": 350,
+    "strong_synthetic": 0
+  },
+  "b_test_unique_tw_ratios": {
+    "natural_split_b_count": 250,
+    "synthetic_disjoint_count": 100,
+    "natural_ratio": 0.7143,
+    "synthetic_ratio": 0.2857,
+    "rule_covered_subset_n": 175,
+    "unseen_root_gen_subset_n": 175
+  },
+  "b_test_unique_stratum_counts": {
+    "T1_empirical": 600,
+    "T2_intl_struct": 350,
+    "T2_strong_rand": 350,
+    "T2_tw_local": 350,
+    "T2_weak": 350
+  },
+  "b_test_unique_zxcvbn_counts": {
+    "0": 142,
+    "1": 797,
+    "2": 324,
+    "3": 297,
+    "4": 440
+  },
+  "b_test_zipf_summary": {
+    "n_accounts": 2000,
+    "unique_passwords": 1825,
+    "unique_rate": 0.9125,
+    "whitelisted_overlap_with_b_test_unique": 145
+  }
+}

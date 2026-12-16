@@ -1,0 +1,115 @@
+{
+  "project": "honeyword-eval-v3.1",
+  "prereg_tag": "v3.0-core-frozen",
+  "final_tag": "v3.1-final",
+  "seeds": {
+    "data_split_seed": 202703,
+    "eval_seeds": [101, 202, 303, 404, 505, 606, 707, 808, 909, 1010],
+    "ext_c_seeds": [101, 202, 303]
+  },
+  "data_spec": {
+    "min_len": 6,
+    "max_len": 32,
+    "ascii_min": 33,
+    "ascii_max": 126,
+    "k_sweetwords": 20,
+    "b_calib_n": 400,
+    "b_test_unique_n": 2000,
+    "b_test_zipf_n": 2000,
+    "dict_size": 500000,
+    "tw_hybrid_weights": {
+      "intl": 0.85,
+      "tw": 0.15
+    },
+    "strata": [
+      "T1_empirical",
+      "T2_weak",
+      "T2_intl_struct",
+      "T2_tw_local",
+      "T2_strong_rand"
+    ],
+    "min_stratum_n": 50
+  },
+  "contract": {
+    "coverage_threshold": 0.95,
+    "timeout_ms_per_account": 5000
+  },
+  "diagnostic_engine": {
+    "features_m9": [
+      "f_dict",
+      "f_nn_lev",
+      "f_nn_kbd",
+      "f_grp_lev",
+      "f_markov",
+      "f_pcfg",
+      "f_entropy",
+      "f_charclass",
+      "f_length"
+    ],
+    "defaults": {
+      "k_target": 20,
+      "nn_mode": "nn1",
+      "c_shift": 1.0,
+      "markov_order": 3,
+      "alpha_smooth": 0.001,
+      "eps_pcfg": 1e-9
+    },
+    "ofat_grid": {
+      "k_target": [10, 20, 50],
+      "nn_mode": ["nn1", "nn2", "median"],
+      "c_shift": [0.5, 1.0, 2.0],
+      "markov_order": [2, 3, 4],
+      "alpha_smooth": [0.0001, 0.001, 0.01],
+      "eps_pcfg": [1e-10, 1e-9, 1e-8]
+    }
+  },
+  "generators_core": {
+    "control": [
+      "ctrl_pos_empirical",
+      "ctrl_neg_star1",
+      "ctrl_neg_rand_ascii"
+    ],
+    "seen": [
+      "gen_tweaking_classic",
+      "gen_dist_tweaking",
+      "gen_markov_2gram",
+      "gen_rethinking_syntax",
+      "gen_andreia_chaff",
+      "gen_tough_nuts_pure",
+      "gen_random_split_a"
+    ],
+    "unseen": [
+      "unseen_erguler_flat",
+      "unseen_pcfg_gen",
+      "unseen_hybrid_axb"
+    ]
+  },
+  "red_team_general": [
+    "rt_dict",
+    "rt_prob",
+    "rt_geom",
+    "rt_tw_rules",
+    "rt_ltr_full",
+    "rt_ltr_nodict"
+  ],
+  "statistics": {
+    "alpha": 0.05,
+    "permutation_iters": 100000,
+    "account_bootstrap_b": 2000,
+    "mc_uniform_null_b": 5000,
+    "kendall_w_null_b": 10000,
+    "kendall_w_target": 0.85,
+    "level2_cross_site_m": [2, 3, 5]
+  },
+  "extension_gates": {
+    "ext_a_min_days_remaining": 14,
+    "ext_b_min_days_remaining": 10,
+    "ext_b_bees_pop": 40,
+    "ext_b_bees_iters": 50,
+    "ext_c_pilot_n": 50,
+    "ext_c_p75_tier1_sec": 25,
+    "ext_c_tier1_n": 400,
+    "ext_c_p75_tier2_sec": 45,
+    "ext_c_tier2_n": 250
+  }
+}

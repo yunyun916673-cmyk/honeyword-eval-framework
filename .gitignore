@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+*.o
+*.bin
+data/raw/*
+data/splits/*
+data/dicts/*
+data/assets/*
+!data/*.sha256
+runs/*
+!runs/.gitkeep

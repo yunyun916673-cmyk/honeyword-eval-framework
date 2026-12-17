@@ -1,0 +1,151 @@
+{
+  "stage": "stage6_ext_b_h6b",
+  "generator_id": "adv_bees_opt",
+  "role": "Adversarial Stress Test (Excluded from H1/H4)",
+  "budget": {
+    "pop": 40,
+    "iters": 50,
+    "candidate_pool": 80,
+    "split_a_only": true
+  },
+  "telemetry": {
+    "coverage_mean": 1.0,
+    "t_load_ms_mean": 487.77,
+    "t_gen_ms_mean": 2607.44
+  },
+  "diagnostic_tw": {
+    "S_sys_cond_mean": 0.877013,
+    "S_sys_cond_sd": 0.003071,
+    "bottleneck": "f_length (10/10)",
+    "D_KS": {
+      "f_dict": 0.02784,
+      "f_nn_lev": 0.071644,
+      "f_nn_kbd": 0.033822,
+      "f_grp_lev": 0.063898,
+      "f_markov": 0.0961,
+      "f_pcfg": 0.100152,
+      "f_entropy": 0.099717,
+      "f_charclass": 0.101922,
+      "f_length": 0.122987
+    },
+    "typo_ed1_cand_rate": 7.9e-05,
+    "typo_ed1_acct_rate": 0.00055
+  },
+  "red_team_general_tw": {
+    "rt_dict": {
+      "Top1": 0.02905,
+      "MeanRank": 10.49545,
+      "AbsRankShift": 0.09065
+    },
+    "rt_prob": {
+      "Top1": 0.02185,
+      "MeanRank": 9.76375,
+      "AbsRankShift": 0.73625
+    },
+    "rt_geom": {
+      "Top1": 0.08375,
+      "MeanRank": 10.06205,
+      "AbsRankShift": 0.43795
+    },
+    "rt_tw_rules": {
+      "Top1": 0.1774,
+      "MeanRank": 8.72885,
+      "AbsRankShift": 1.77115
+    },
+    "rt_ltr_full": {
+      "Top1": 0.10605,
+      "MeanRank": 8.14715,
+      "AbsRankShift": 2.35285
+    },
+    "rt_ltr_nodict": {
+      "Top1": 0.09355,
+      "MeanRank": 8.36525,
+      "AbsRankShift": 2.13475
+    }
+  },
+  "whitebox_rt_informed": {
+    "Top1": 0.63035,
+    "Top1_sd": 0.009869,
+    "Top3": 0.8609,
+    "MRR": 0.759717,
+    "MeanRank": 1.9571,
+    "AbsRankShift": 8.5429,
+    "lgbm_best_iter": 250,
+    "split_c_coverage": 1.0,
+    "top_features_gain": [
+      {
+        "feature": "luds_match_frac",
+        "gain": 29610.19
+      },
+      {
+        "feature": "rank_f_nn_kbd",
+        "gain": 14148.22
+      },
+      {
+        "feature": "rank_f_grp_lev",
+        "gain": 9060.28
+      },
+      {
+        "feature": "rank_f_nn_lev",
+        "gain": 6224.36
+      },
+      {
+        "feature": "raw_f_pcfg",
+        "gain": 5848.13
+      },
+      {
+        "feature": "len_match_frac",
+        "gain": 5442.91
+      },
+      {
+        "feature": "dmed_f_nn_lev",
+        "gain": 5101.12
+      },
+      {
+        "feature": "raw_f_markov",
+        "gain": 3981.79
+      }
+    ]
+  },
+  "adversarial_evasion_audit": {
+    "observed_S_sys_cond": 0.877,
+    "predicted_wb_Top1_from_real10_trend": 0.108,
+    "observed_wb_Top1": 0.6303,
+    "evasion_residual_obs_minus_pred": 0.5223,
+    "evasion_gap_wb_minus_ltr_full": 0.5243
+  },
+  "level2_unique": {
+    "single_site": {
+      "n_ok": 2000.0,
+      "decoy_unique_rate": 0.923487,
+      "acct_shared_decoy_rate": 0.6828,
+      "max_decoy_freq": 251.3,
+      "min_freq_top1": 0.054989,
+      "excl_ge3_top1": 0.05413,
+      "excl_ge3_rem_cands": 18.61995,
+      "max_freq_top1": 0.017977,
+      "D_KS_gfreq": 0.066741,
+      "Mean_u_mid": 0.460358
+    },
+    "cross_site": {
+      "m=2": {
+        "n_accounts": 2000.0,
+        "mean_inter_size": 1.0923,
+        "exact_lock_rate": 0.9214,
+        "expected_top1": 0.958703
+      },
+      "m=3": {
+        "n_accounts": 2000.0,
+        "mean_inter_size": 1.018833,
+        "exact_lock_rate": 0.982833,
+        "expected_top1": 0.991208
+      },
+      "m=5": {
+        "n_accounts": 2000.0,
+        "mean_inter_size": 1.00375,
+        "exact_lock_rate": 0.99675,
+        "expected_top1": 0.998292
+      }
+    }
+  }
+}

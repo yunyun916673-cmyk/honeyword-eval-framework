@@ -1,0 +1,193 @@
+{
+  "n_feature_rows": 80000,
+  "features": [
+    "f_dict",
+    "f_nn_lev",
+    "f_nn_kbd",
+    "f_grp_lev",
+    "f_markov",
+    "f_pcfg",
+    "f_entropy",
+    "f_charclass",
+    "f_length"
+  ],
+  "vif_pearson": {
+    "f_dict": 1.0863,
+    "f_nn_lev": 22.1395,
+    "f_nn_kbd": 19.7038,
+    "f_grp_lev": 16.2257,
+    "f_markov": 4.533,
+    "f_pcfg": 7.0024,
+    "f_entropy": 3.3966,
+    "f_charclass": 1.2799,
+    "f_length": 4.2884
+  },
+  "vif_spearman": {
+    "f_dict": 1.2203,
+    "f_nn_lev": 15.8709,
+    "f_nn_kbd": 10.7464,
+    "f_grp_lev": 10.7241,
+    "f_markov": 2.9743,
+    "f_pcfg": 4.9515,
+    "f_entropy": 3.4572,
+    "f_charclass": 1.3085,
+    "f_length": 3.9386
+  },
+  "max_vif_pearson": 22.1395,
+  "max_vif_spearman": 15.8709,
+  "top_abs_spearman_pairs": [
+    {
+      "pair": "f_nn_lev vs f_grp_lev",
+      "spearman_rho": 0.9485
+    },
+    {
+      "pair": "f_nn_lev vs f_nn_kbd",
+      "spearman_rho": 0.9373
+    },
+    {
+      "pair": "f_nn_kbd vs f_grp_lev",
+      "spearman_rho": 0.906
+    },
+    {
+      "pair": "f_entropy vs f_length",
+      "spearman_rho": 0.7702
+    },
+    {
+      "pair": "f_markov vs f_pcfg",
+      "spearman_rho": 0.7387
+    },
+    {
+      "pair": "f_pcfg vs f_length",
+      "spearman_rho": -0.6654
+    },
+    {
+      "pair": "f_pcfg vs f_entropy",
+      "spearman_rho": -0.6492
+    },
+    {
+      "pair": "f_nn_kbd vs f_length",
+      "spearman_rho": 0.5132
+    },
+    {
+      "pair": "f_grp_lev vs f_length",
+      "spearman_rho": 0.51
+    },
+    {
+      "pair": "f_nn_lev vs f_length",
+      "spearman_rho": 0.4945
+    }
+  ],
+  "spearman_matrix": {
+    "f_dict": {
+      "f_dict": 1.0,
+      "f_nn_lev": -0.1422,
+      "f_nn_kbd": -0.1704,
+      "f_grp_lev": -0.1612,
+      "f_markov": 0.3063,
+      "f_pcfg": 0.379,
+      "f_entropy": -0.1631,
+      "f_charclass": -0.0323,
+      "f_length": -0.2319
+    },
+    "f_nn_lev": {
+      "f_dict": -0.1422,
+      "f_nn_lev": 1.0,
+      "f_nn_kbd": 0.9373,
+      "f_grp_lev": 0.9485,
+      "f_markov": -0.1742,
+      "f_pcfg": -0.3794,
+      "f_entropy": 0.3833,
+      "f_charclass": 0.2036,
+      "f_length": 0.4945
+    },
+    "f_nn_kbd": {
+      "f_dict": -0.1704,
+      "f_nn_lev": 0.9373,
+      "f_nn_kbd": 1.0,
+      "f_grp_lev": 0.906,
+      "f_markov": -0.3088,
+      "f_pcfg": -0.4895,
+      "f_entropy": 0.4427,
+      "f_charclass": 0.207,
+      "f_length": 0.5132
+    },
+    "f_grp_lev": {
+      "f_dict": -0.1612,
+      "f_nn_lev": 0.9485,
+      "f_nn_kbd": 0.906,
+      "f_grp_lev": 1.0,
+      "f_markov": -0.1535,
+      "f_pcfg": -0.3806,
+      "f_entropy": 0.3858,
+      "f_charclass": 0.2091,
+      "f_length": 0.51
+    },
+    "f_markov": {
+      "f_dict": 0.3063,
+      "f_nn_lev": -0.1742,
+      "f_nn_kbd": -0.3088,
+      "f_grp_lev": -0.1535,
+      "f_markov": 1.0,
+      "f_pcfg": 0.7387,
+      "f_entropy": -0.4584,
+      "f_charclass": -0.1126,
+      "f_length": -0.286
+    },
+    "f_pcfg": {
+      "f_dict": 0.379,
+      "f_nn_lev": -0.3794,
+      "f_nn_kbd": -0.4895,
+      "f_grp_lev": -0.3806,
+      "f_markov": 0.7387,
+      "f_pcfg": 1.0,
+      "f_entropy": -0.6492,
+      "f_charclass": -0.2016,
+      "f_length": -0.6654
+    },
+    "f_entropy": {
+      "f_dict": -0.1631,
+      "f_nn_lev": 0.3833,
+      "f_nn_kbd": 0.4427,
+      "f_grp_lev": 0.3858,
+      "f_markov": -0.4584,
+      "f_pcfg": -0.6492,
+      "f_entropy": 1.0,
+      "f_charclass": -0.1467,
+      "f_length": 0.7702
+    },
+    "f_charclass": {
+      "f_dict": -0.0323,
+      "f_nn_lev": 0.2036,
+      "f_nn_kbd": 0.207,
+      "f_grp_lev": 0.2091,
+      "f_markov": -0.1126,
+      "f_pcfg": -0.2016,
+      "f_entropy": -0.1467,
+      "f_charclass": 1.0,
+      "f_length": 0.0452
+    },
+    "f_length": {
+      "f_dict": -0.2319,
+      "f_nn_lev": 0.4945,
+      "f_nn_kbd": 0.5132,
+      "f_grp_lev": 0.51,
+      "f_markov": -0.286,
+      "f_pcfg": -0.6654,
+      "f_entropy": 0.7702,
+      "f_charclass": 0.0452,
+      "f_length": 1.0
+    }
+  },
+  "vif_within_group_rank": {
+    "f_dict": 1.1099,
+    "f_nn_lev": 3.1381,
+    "f_nn_kbd": 2.2944,
+    "f_grp_lev": 2.8068,
+    "f_markov": 1.3782,
+    "f_pcfg": 1.7697,
+    "f_entropy": 1.4969,
+    "f_charclass": 1.0624,
+    "f_length": 2.4646
+  },
+  "max_vif_within_group_rank": 3.1381
+}

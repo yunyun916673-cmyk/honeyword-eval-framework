@@ -11,3 +11,4 @@ data/assets/*
 !data/*.sha256
 runs/*
 !runs/.gitkeep
+models/

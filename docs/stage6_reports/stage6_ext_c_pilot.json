@@ -1,0 +1,19 @@
+{
+  "stage": "stage6_ext_c_pilot_gate",
+  "model_file": "models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "pilot_n": 50,
+  "zeroshot_mean_sec": 5.999,
+  "full_mean_sec": 8.287,
+  "combined_mean_sec": 14.286,
+  "combined_p50_sec": 14.106,
+  "combined_p75_sec": 15.588,
+  "zeroshot_ok_rate": 0.72,
+  "full_ok_rate": 0.6,
+  "zeroshot_mean_tokens": 259.7,
+  "full_mean_tokens": 507.6,
+  "decision": "GO_TIER1",
+  "locked_n_llm": 400,
+  "projected_hours_at_p75": 5.2,
+  "projected_hours_at_mean": 4.76
+}

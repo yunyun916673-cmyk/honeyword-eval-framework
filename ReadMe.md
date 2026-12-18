@@ -14,9 +14,7 @@
 * **統一輸出契約（Zero Silent Padding）**：每帳號必須輸出剛好 $k = 20$ 筆互不重複之可視 ASCII 字串（長度 $6\text{–}32$），禁止任何靜默隨機補齊；合法覆蓋率低於 $95\%$ 者標記 `[LOW_COV]`，打字誤觸風險（$\text{ED} \le 1$）獨立揭露。
 * **九維無母數雙向平坦度診斷**：萃取字典常見度、群組幾何距離、馬可夫與 PCFG 機率及表面結構共 $M = 9$ 項特徵，計算真實密碼於組內排名之雙尾 Kolmogorov-Smirnov 距離 $D_{\text{KS}, j}$，並以瓶頸分數衡量雙向暴露風險：
 
-  $$
-  S_{\text{sys,cond}} = 1 - \max_{j \in \{1, \dots, 9\}} D_{\text{KS}, j}
-  $$
+  $$S_{\text{sys,cond}} = 1 - \max_{j \in \{1, \dots, 9\}} D_{\text{KS}, j}$$
 
 ---
 
